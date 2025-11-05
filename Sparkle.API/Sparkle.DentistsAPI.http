@@ -1,0 +1,41 @@
+@Sparkle.API_HostAddress = http://localhost:5041/api/dentists
+
+GET {{Sparkle.API_HostAddress}}
+
+###
+
+GET {{Sparkle.API_HostAddress}}?page=2&recordsPerPage=1
+Accept: application/json
+
+###
+
+GET {{Sparkle.API_HostAddress}}/019a5385-84f7-75b2-8305-215b35916575
+Accept: application/json
+
+###
+
+POST {{Sparkle.API_HostAddress}}
+Content-Type: application/json
+
+{
+  "name" : "Dirk Visser",
+  "email" : "visserd@sparkle.co.za"
+}
+
+###
+
+PUT {{Sparkle.API_HostAddress}}/019a5385-84f7-75b2-8305-215b35916575
+Content-Type: application/json
+
+{
+  "name" : "Drikus",
+  "email" : "drikus.visser@sparkle.co.za"
+}
+
+###
+
+DELETE {{Sparkle.API_HostAddress}}/019a5385-84f7-75b2-8305-215b35916575
+Content-Type: application/json
+
+
+###

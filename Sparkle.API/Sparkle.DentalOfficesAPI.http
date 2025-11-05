@@ -1,0 +1,36 @@
+@Sparkle.API_HostAddress = http://localhost:5041/api/dental-offices
+
+
+GET {{Sparkle.API_HostAddress}}
+Accept: application/json
+
+###
+
+GET {{Sparkle.API_HostAddress}}/92b19da7-c107-4714-b94c-08de1b1553f2
+Accept: application/json
+
+###
+
+POST {{Sparkle.API_HostAddress}}
+Content-Type: application/json
+
+{
+  "name" : "Gezina Dental Chambers"
+}
+
+###
+
+PUT {{Sparkle.API_HostAddress}}/92b19da7-c107-4714-b94c-08de1b1553f2
+Content-Type: application/json
+
+{
+  "name" : "Montana Dental Chambers"
+}
+
+###
+
+DELETE {{Sparkle.API_HostAddress}}/92b19da7-c107-4714-b94c-08de1b1553f2
+Content-Type: application/json
+
+
+###

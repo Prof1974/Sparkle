@@ -1,0 +1,18 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
+using Sparkle.Domain.Entities;
+
+namespace Sparkle.Persistence.Configurations
+{
+    internal class AppointmentConfig : IEntityTypeConfiguration<Appointment>
+    {
+        public void Configure(EntityTypeBuilder<Appointment> builder)
+        {
+            builder.ComplexProperty(prop => prop.TimeInterval, action =>
+            {
+                action.Property(e => e.Start).HasColumnName("StartDate");
+                action.Property(e => e.End).HasColumnName("EndDate");
+            });
+        }
+    }
+}
